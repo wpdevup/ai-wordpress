@@ -68,6 +68,7 @@ An awesome list of AI in/with/and WordPress, themes, plugins and interesting thi
 ## Services
 
 * [Telex](https://telex.automattic.ai/) - AI-Assisted Authoring Environment for WordPress Blocks, transform ideas into fully functional WordPress blocks with Telex.
+* [WP Agent](https://wpagent.dev/) - WordPress plugin and hosted service that lets site owners request actions (plugin installs, content, WooCommerce settings, updates) with permissions set in WordPress and a site action log. Free tier; paid plans.
 
 
 ## Other
