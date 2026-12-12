@@ -62,6 +62,7 @@ An awesome list of AI in/with/and WordPress, themes, plugins and interesting thi
 * [WebDecoy Bot Detection](https://wordpress.org/plugins/webdecoy/) - Free WordPress plugin for AI crawler detection and optional blocking, with local detection logs and a default monitor mode. Runs without an account or API key; cloud connection is optional.
 * [WP MCP](https://github.com/wpmcp/wpmcp) - MCP server plugin built on the WordPress Abilities API: 407 abilities (274 in the free plugin) for content, Gutenberg, Elementor and other page builders, WooCommerce, SEO and forms. Every supported write is snapshotted first and can be rolled back from the AI client or wp-admin. GPLv2 or later, with a paid Pro tier.
 * [DoneCove AI Crawler & GEO Manager](https://wordpress.org/plugins/donecove-ai-crawler-geo-manager/) - Official GPLv2 WordPress plugin to manage 3-tier AI search vs. model-training rules in robots.txt (OAI-SearchBot, Claude-SearchBot, PerplexityBot vs. GPTBot, ClaudeBot), preview a 10-bot policy matrix, serve a dynamic /llms.txt index, and output Organization & WebSite JSON-LD schema.
+* [Wiro AI](https://wordpress.org/plugins/wiro-ai/) - Featured images from the post title (one post or in bulk), image edits from a prompt, upscaling, background removal, alt text, narration, and title, excerpt and SEO description suggestions in the block editor, using models from the Wiro AI catalog of 1,000+. Shows the price before each request, with a usage history and an optional monthly spending limit. Needs a Wiro AI API key; GPLv2 or later.
 
 ## AI Powered Plugins
 
