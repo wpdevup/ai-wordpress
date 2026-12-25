@@ -73,6 +73,7 @@ An awesome list of AI in/with/and WordPress, themes, plugins and interesting thi
 
 * [Telex](https://telex.automattic.ai/) - AI-Assisted Authoring Environment for WordPress Blocks, transform ideas into fully functional WordPress blocks with Telex.
 * [WP Agent](https://wpagent.dev/) - WordPress plugin and hosted service that lets site owners request actions (plugin installs, content, WooCommerce settings, updates) with permissions set in WordPress and a site action log. Free tier; paid plans.
+* [RankHound](https://rankhound.ai/) - SEO automation software built on Google Search Console data that researches winnable keywords, checks existing site pages to prevent cannibalization, drafts articles with hero images and internal links, and publishes approved posts directly to WordPress or via webhook. Paid plans from $29/mo (7-day trial).
 
 
 ## Other
