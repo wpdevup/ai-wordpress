@@ -65,6 +65,7 @@ An awesome list of AI in/with/and WordPress, themes, plugins and interesting thi
 * [Wiro AI](https://wordpress.org/plugins/wiro-ai/) - Featured images from the post title (one post or in bulk), image edits from a prompt, upscaling, background removal, alt text, narration, and title, excerpt and SEO description suggestions in the block editor, using models from the Wiro AI catalog of 1,000+. Shows the price before each request, with a usage history and an optional monthly spending limit. Needs a Wiro AI API key; GPLv2 or later.
 * [Seonix](https://wordpress.org/plugins/seonix/) - Connects a WordPress site to the Seonix service: AI-written SEO articles arrive as posts with images, categories and SEO meta, published on a schedule or saved as drafts. The plugin is free; the hosted service has a free plan and paid plans.
 * [Geordy](https://wordpress.org/plugins/geordy/) - Connects a WordPress site to the Geordy service: a clean copy of each page for AI tools, and a view of which AI crawlers fetch those copies and which AI answers link to the site. The plugin is free; the service has a free plan (1 site, 5 pages) and paid plans.
+* [Automatio Connect](https://wordpress.org/plugins/automatio-connect/) - Helper plugin for a site connected to the Automatio AI agent, which works through the WordPress REST API with an Application Password you approve. Reports waiting plugin and theme updates. Needs an Automatio account (free to start).
 
 ## AI Powered Plugins
 
