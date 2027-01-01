@@ -66,6 +66,7 @@ An awesome list of AI in/with/and WordPress, themes, plugins and interesting thi
 * [Seonix](https://wordpress.org/plugins/seonix/) - Connects a WordPress site to the Seonix service: AI-written SEO articles arrive as posts with images, categories and SEO meta, published on a schedule or saved as drafts. The plugin is free; the hosted service has a free plan and paid plans.
 * [Geordy](https://wordpress.org/plugins/geordy/) - Connects a WordPress site to the Geordy service: a clean copy of each page for AI tools, and a view of which AI crawlers fetch those copies and which AI answers link to the site. The plugin is free; the service has a free plan (1 site, 5 pages) and paid plans.
 * [QuatroChat](https://wordpress.org/plugins/quatrochat/) - Adds an AI chatbot and live chat widget to WordPress and WooCommerce sites: the assistant answers visitor questions from the site's pages, FAQs and documents, can recommend products from a Google Shopping feed, and hands conversations over to the site owner's team in a shared inbox.
+* [Automatio Connect](https://wordpress.org/plugins/automatio-connect/) - Helper plugin for a site connected to the Automatio AI agent, which works through the WordPress REST API with an Application Password you approve. Reports waiting plugin and theme updates. Needs an Automatio account (free to start).
 
 ## AI Powered Plugins
 
