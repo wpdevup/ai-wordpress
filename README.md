@@ -93,6 +93,7 @@ An awesome list of AI in/with/and WordPress, themes, plugins and interesting thi
 * [Chrome extension](https://github.com/kztmk/chrome-extension-ai-writer) - Chrome extension that post ChatGPT prompts and completions to WordPress
 * [WordPress robots.txt Generator with AI Crawler Toggles](https://odiethemes.com/tools/wordpress-robots-txt-generator/) - Free browser tool that writes a WordPress robots.txt with per-crawler toggles for AI crawlers such as GPTBot.
 * [Flavian](https://github.com/PMDevSolutions/Flavian) - Claude Code toolkit for WordPress development. It converts a Figma design, Canva HTML export or InDesign file into an FSE block theme (theme.json, templates, block patterns) on a local Docker WordPress site, and adds agents and skills for PHPCS checks, security hardening and tests. MIT licensed.
+* [GA4 order gap](https://github.com/capmasa/ga4-order-gap) - Agent Skill for Claude Code and other agents that compares a WooCommerce order export with GA4 purchases by transaction ID. Lists the orders missing from GA4, the day the gap started and the payment methods affected. Runs locally, MIT.
 
 
 ## Resources
